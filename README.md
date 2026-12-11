@@ -1,102 +1,75 @@
-## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
-|---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
-
----
-
+# EXP-3	STAIR CASE WIRING                     
+### NAME :Nithish D M
+### REG NO : 212224235001
+ 
 ## AIM
 
-To control the status of the given lamp by using two-way switches.
+ To control the status of the given lamp by using two–way switches. 
+ 
+## APPARATUS REQUIRED:
 
-## APPARATUS REQUIRED
+S. No      Name of the apparatus	      Range / Type        Quantity
 
-| S. No. | Name of the apparatus | Range / Type | Quantity |
-|:---:|:---:|:---:|:---:|
-| 1 | Incandescent lamp | 60 W | 1 No. |
-| 2 | Lamp holder | Pendant type | 1 No. |
-| 3 | SPDT switch | 230 V, 5 A | 2 Nos. |
-| 4 | Wires | 1/18" | As required |
-| 5 | PVC pipe | 1/4" | As required |
-| 6 | Wooden board | — | 1 No. |
-| 7 | Round block | — | 1 No. |
-| 8 | Simulation software | Proteus Design Suite | 1 |
+1	       Incandescent Lamp	             60W	               1 No.
+2	       Lamp Holder	                     Pendent Type	    1 No.
+3	       SPDT Switch	230V,5A	2 Nos
+4	       Wires	                         1/18”	             As per requirement
+5	       P.V.C Pipe	                     1/4"	             As per requirement
+6	       Wooden Board	                       -            	1 No.
+7	       Round block	                       -            	 1 No.
 
-## THEORY
 
-- A two-way switch is installed near the first step of the stairs. The other two-way switch is installed at the upper part where the stairs end.
-- The light point is provided between the first and last stair at an adequate location and height. If the light is switched on by the lower switch, it can be switched off by the switch at the top, or vice versa.
-- The circuit can also be used in places like a bedroom, where the person need not walk back to the place from where the light was switched on in order to switch it off.
-- Two numbers of two-way switches are used for this purpose. The supply is given to the switch at the short-circuited (common) terminal.
-- The connection to the light point is taken from the similar short-circuited (common) terminal of the second switch. The other two independent terminals of each switch are connected through cables.
+## Theory:
+
+•	A two way switch is installed near the first step of the stairs. The other two way switch is installed at the upper part where the stair ends.
+
+•	The light point is provided between first and last stair at an adequate location and height if the light is switched on by the lower switch. It can be switched off by the switch at the top or vice versa.
+
+•	The circuit can be used at the places like bed room where the person may  not  have  to  travel for switching off the light to the place from where the light is switched on.
+
+•	Two  numbers  of  two-way  switches  are  used  for  the  purpose.  The supply is given to the switch at the short circuited terminals.
+•	The  connection  to  the  light  point  is  taken  from  the  similar  short circuited  terminal  of  the   second  switch.   Order  two  independent terminals of each circuit are connected through  cables
 
 ## PROCEDURE
 
-1. Place the accessories on the wiring board as per the circuit diagram.
-2. Place the PVC pipe and insert two wires into the PVC pipe.
-3. Take one wire; connect one end to the phase side and the other end to the middle (common) point of SPDT switch 1.
-4. The upper point of SPDT switch 1 is connected to the lower point of SPDT switch 2.
-5. The lower point of SPDT switch 1 is connected to the upper point of SPDT switch 2.
-6. Another wire is taken through the PVC pipe, and the middle (common) point of SPDT switch 2 is connected to one end of the lamp holder.
-7. The other end of the lamp holder is connected to the neutral line.
-8. Screw the accessories on the board and switch on the supply.
-9. Test the circuit for all possible combinations of switch positions.
+•  Place the accessories on the wiring board as per the circuit diagram.
 
-## A. DIRECT CONNECTION
+•  Place the P.V.C pipe and insert two wires into the P.V.C pipe.
 
-### Circuit diagram
+•	Take one wire connect one end to the phase side and other end to the middle point of SPDT switch 1
 
-*[ Insert the direct connection circuit diagram here ]*
+•  Upper point of SPDT switch 1 is connected to the lower point of SPDT
+switch2.
 
-**Figure 1:** Staircase wiring – direct connection
+•  Lower point of SPDT 1 is connected to the upper point SPDT switch2.
 
-### Tabulation 1: Truth table – direct connection
+•	Another wire taken through a P.V.C pipe and middle point of SPDT switch 2 is connected to one end of the lamp holder.
 
-*Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
+•  Another end of lamp holder is connected to neutral line.
 
-| S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
-|:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+•  Screw the accessories on the board and switch on the supply.
 
-## B. CROSS CONNECTION
+•  Circuit is tested for all possible combination of switch positions.
 
-### Circuit diagram
 
-*[ Insert the cross connection circuit diagram here ]*
+## Direct connection: CIRCUIT DIAGRAM: 
 
-**Figure 2:** Staircase wiring – cross connection
+<img width="1442" height="898" alt="image" src="https://github.com/user-attachments/assets/577f4b8e-a958-4ffb-8bcc-5e289906478b" />
 
-### Tabulation 2: Truth table – cross connection
+#### Tabulation:1
+<img width="492" height="359" alt="image" src="https://github.com/user-attachments/assets/f2034ebd-12d2-4900-8eef-3219b9ff4753" />
 
-*Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
+## Cross connection: CIRCUIT DIAGRAM:
 
-| S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
-|:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+<img width="1438" height="897" alt="image" src="https://github.com/user-attachments/assets/acb9cbe4-5209-42fe-b94c-691fa47e7545" />
 
-## SIMULATION USING PROTEUS
 
-Build both the direct and cross connection circuits in Proteus using an AC source, two SPDT switches and a lamp. Run the simulation for each switch combination and paste screenshots showing the lamp ON and OFF states.
+#### Tabulation:2
 
-### A. Direct connection – simulation
+<img width="521" height="439" alt="image" src="https://github.com/user-attachments/assets/3c7fe903-ad87-4af6-a7df-5738530138de" />
 
-*[ Paste the Proteus direct connection simulation screenshot here ]*
 
-**Figure 3:** Proteus simulation – direct connection
+## RESULT:
 
-### B. Cross connection – simulation
-
-*[ Paste the Proteus cross connection simulation screenshot here ]*
-
-**Figure 4:** Proteus simulation – cross connection
-
-## RESULT
-
-Thus, the staircase wiring was connected and tested for both direct and cross connections, and the lamp was controlled from two different places using two-way switches.
+Thus the staircase wiring is connected and tested.
